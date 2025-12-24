@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>anaonline - Start your free trial</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Outfit:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="navbar navbar--dark">
+      <div class="container navbar__inner">
+        <a href="#top" class="logo navbar__brand" aria-label="anaonline">
+          <img
+            src="files/logo-dark.png"
+            alt="anaonline"
+            class="navbar__brandLogo"
+          />
+        </a>
+
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+          ☰
+        </button>
+
+        <nav class="navbar__nav desktop-only" aria-label="Primary">
+          <ul class="nav-links navbar__links">
+            <li class="nav-item has-mega" data-mega="solutions">
+              <button class="nav-link" type="button" data-key="nav_solutions">
+                Solutions
+              </button>
+              <div class="mega-menu">
+                <div class="mega-menu__inner">
+                  <div class="mega-col">
+                    <div class="mega-title" data-key="mega_solutions_business">
+                      Business
+                    </div>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-store mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_pos"
+                        >
+                          Point of Sale
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_pos_desc"
+                        >
+                          Sell anywhere
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-shopping-cart mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_ecommerce"
+                        >
+                          Ecommerce
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_ecommerce_desc"
+                        >
+                          Create online store
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-mobile-alt mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_mobile"
+                        >
+                          Mobile App
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_mobile_desc"
+                        >
+                          Manage on the go
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-credit-card mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_payments"
+                        >
+                          Payments
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_payments_desc"
+                        >
+                          Accept payments
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="mega-col">
+                    <div class="mega-title" data-key="mega_solutions_grow">
+                      Grow
+                    </div>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-chart-line mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_analytics"
+                        >
+                          Analytics
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_analytics_desc"
+                        >
+                          Track performance
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-bullseye mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_marketing"
+                        >
+                          Marketing
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_marketing_desc"
+                        >
+                          Reach customers
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-users mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_customers"
+                        >
+                          Customers
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_customers_desc"
+                        >
+                          Build relationships
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-share-alt mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_sales"
+                        >
+                          Sales Channels
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_sales_desc"
+                        >
+                          Expand reach
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="mega-col">
+                    <div class="mega-title" data-key="mega_solutions_manage">
+                      Manage
+                    </div>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-box mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_inventory"
+                        >
+                          Inventory
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_inventory_desc"
+                        >
+                          Track stock
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-truck mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_shipping"
+                        >
+                          Shipping
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_shipping_desc"
+                        >
+                          Deliver orders
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-store-alt mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_retail"
+                        >
+                          Retail
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_retail_desc"
+                        >
+                          In-store sales
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                      <i class="fas fa-cogs mega-item__icon"></i>
+                      <div>
+                        <div
+                          class="mega-item__label"
+                          data-key="mega_solutions_integrations"
+                        >
+                          Integrations
+                        </div>
+                        <div
+                          class="mega-item__desc"
+                          data-key="mega_solutions_integrations_desc"
+                        >
+                          Connect tools
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="mega-col mega-col--aside">
+                    <div class="mega-aside">
+                      <div class="mega-title" data-key="mega_solutions_tools">
+                        Tools
+                      </div>
+                      <a href="#" class="mega-aside__item">
+                        <i class="fas fa-palette mega-item__icon"></i>
+                        <span data-key="mega_solutions_theme_store"
+                          >Theme Store</span
+                        >
+                      </a>
+                      <a href="#" class="mega-aside__item">
+                        <i class="fas fa-plug mega-item__icon"></i>
+                        <span data-key="mega_solutions_app_store"
+                          >App Store</span
+                        >
+                      </a>
+                      <a href="#" class="mega-aside__item">
+                        <i class="fas fa-blog mega-item__icon"></i>
+                        <span data-key="mega_solutions_blog">Blog</span>
+                      </a>
+                      <a href="#" class="mega-aside__item">
+                        <i class="fas fa-book mega-item__icon"></i>
+                        <span data-key="mega_solutions_docs"
+                          >Documentation</span
+                        >
+                      </a>
+                      <a href="#" class="mega-aside__item">
+                        <i class="fas fa-headset mega-item__icon"></i>
+                        <span data-key="mega_solutions_support"
+                          >24/7 Support</span
+                        >
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="mega-menu__footer">
+                  <a href="#" class="mega-foot-item">
+                    <div class="mega-foot-title">anaonline Developers</div>
+                    <div class="mega-foot-desc">Build with powerful APIs</div>
+                  </a>
+                  <a href="#" class="mega-foot-item">
+                    <div class="mega-foot-title">Plus</div>
+                    <div class="mega-foot-desc">For growing brands</div>
+                  </a>
+                  <a href="#" class="mega-foot-item">
+                    <div class="mega-foot-title">All Products</div>
+                    <div class="mega-foot-desc">Explore features</div>
+                  </a>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#features" data-key="nav_features"
+                >Features</a
+              >
+            </li>
+
+            <li class="nav-item has-mega" data-mega="resources">
+              <button class="nav-link" type="button">Resources</button>
+              <div class="mega-menu mega-menu--compact" role="menu">
+                <div class="mega-menu__inner">
+                  <div class="mega-col">
+                    <div class="mega-title">Help and support</div>
+                    <a class="mega-item" href="#">
+                      <i class="fas fa-life-ring mega-item__icon"></i>
+                      <div>
+                        <div class="mega-item__label">Help center</div>
+                        <div class="mega-item__desc">Get 24/7 support</div>
+                      </div>
+                    </a>
+                    <a class="mega-item" href="#">
+                      <i class="fas fa-book-open mega-item__icon"></i>
+                      <div>
+                        <div class="mega-item__label">How‑to guides</div>
+                        <div class="mega-item__desc">
+                          Step‑by‑step playbooks
+                        </div>
+                      </div>
+                    </a>
+                    <a class="mega-item" href="#">
+                      <i class="fas fa-graduation-cap mega-item__icon"></i>
+                      <div>
+                        <div class="mega-item__label">Business courses</div>
+                        <div class="mega-item__desc">Learn from experts</div>
+                      </div>
+                    </a>
+                    <a class="mega-item" href="#">
+                      <i class="fas fa-newspaper mega-item__icon"></i>
+                      <div>
+                        <div class="mega-item__label">Blog</div>
+                        <div class="mega-item__desc">Insights & trends</div>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="mega-col">
+                    <div class="mega-title">Popular topics</div>
+                    <a class="mega-item" href="#">
+                      <i class="fas fa-question-circle mega-item__icon"></i>
+                      <div>
+                        <div class="mega-item__label">What is anaonline?</div>
+                        <div class="mega-item__desc">How it works</div>
+                      </div>
+                    </a>
+                    <a class="mega-item" href="#">
+                      <i class="fas fa-paint-brush mega-item__icon"></i>
+                      <div>
+                        <div class="mega-item__label">Branding</div>
+                        <div class="mega-item__desc">Build from scratch</div>
+                      </div>
+                    </a>
+                    <a class="mega-item" href="#">
+                      <i class="fas fa-search mega-item__icon"></i>
+                      <div>
+                        <div class="mega-item__label">Ecommerce SEO</div>
+                        <div class="mega-item__desc">
+                          Improve search ranking
+                        </div>
+                      </div>
+                    </a>
+                    <a class="mega-item" href="#">
+                      <i class="fas fa-chart-bar mega-item__icon"></i>
+                      <div>
+                        <div class="mega-item__label">Business growth</div>
+                        <div class="mega-item__desc">Scale with confidence</div>
+                      </div>
+                    </a>
+                  </div>
+                  <div class="mega-col mega-col--aside">
+                    <div class="mega-aside">
+                      <div class="mega-title">Essential tools</div>
+                      <a class="mega-aside__item" href="#">
+                        <i class="fas fa-palette mega-item__icon"></i>
+                        Logo maker
+                      </a>
+                      <a class="mega-aside__item" href="#">
+                        <i class="fas fa-camera mega-item__icon"></i>
+                        Stock photography
+                      </a>
+                      <a class="mega-aside__item" href="#">
+                        <i class="fas fa-file-alt mega-item__icon"></i>
+                        Business plan template
+                      </a>
+                      <a class="mega-aside__item" href="#">
+                        <i class="fas fa-qrcode mega-item__icon"></i>
+                        QR code generator
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#stories" data-key="nav_stories"
+                >Stories</a
+              >
+            </li>
+
+            <li class="nav-item has-mega" data-mega="whatsnew">
+              <button class="nav-link" type="button">What’s new</button>
+              <div class="mega-menu mega-menu--cards" role="menu">
+                <div class="mega-menu__inner mega-menu__inner--cards">
+                  <a class="mega-card" href="#">
+                    <i class="fas fa-code-branch mega-card__icon"></i>
+                    <div class="mega-card__title">Changelog</div>
+                    <div class="mega-card__desc">Source for recent updates</div>
+                  </a>
+                  <a class="mega-card" href="#">
+                    <i class="fas fa-snowflake mega-card__icon"></i>
+                    <div class="mega-card__title">Winter '26 Edition</div>
+                    <div class="mega-card__desc">150+ product updates</div>
+                  </a>
+                  <a class="mega-card" href="#">
+                    <i class="fas fa-archive mega-card__icon"></i>
+                    <div class="mega-card__title">All Editions</div>
+                    <div class="mega-card__desc">Archive of releases</div>
+                  </a>
+                  <a class="mega-card" href="#">
+                    <i class="fas fa-newspaper mega-card__icon"></i>
+                    <div class="mega-card__title">Newsroom</div>
+                    <div class="mega-card__desc">Company news & press</div>
+                  </a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="navbar__actions desktop-only">
+          <a class="nav-link" href="#">Log in</a>
+          <a href="#" class="btn btn-primary navbar__cta" data-key="btn_start"
+            >Start free trial</a
+          >
+          <button class="lang-toggle navbar__lang" onclick="toggleLanguage()">
+            العربية
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section - DARK -->
+    <section class="hero" id="top">
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source src="files/landing-page-header-video.webm" type="video/webm" />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-content animate-fade-up">
+          <h1 data-key="hero_title" style="color: #fff">
+            Be the next big Shop.
+          </h1>
+          <p
+            class="subtitle"
+            data-key="hero_subtitle"
+            style="
+              font-size: 1.25rem;
+              margin: 2rem 0;
+              color: rgba(255, 255, 255, 0.8);
+            "
+          >
+            anaonline helps merchants boost their digital presence and sell
+            everywhere from one place.
+          </p>
+          <div class="cta-group flex gap-1" style="flex-wrap: wrap">
+            <a href="#" class="btn btn-primary" data-key="hero_cta_primary"
+              >Start free trial</a
+            >
+            <a
+              href="#features"
+              class="btn btn-secondary"
+              data-key="hero_cta_secondary"
+              >See how it works</a
+            >
+          </div>
+          <p
+            class="hero-fineprint"
+            data-key="hero_fineprint"
+            style="
+              margin-top: 1.25rem;
+              color: rgba(255, 255, 255, 0.65);
+              font-size: 0.95rem;
+              max-width: 38rem;
+            "
+          >
+            Try anaonline for free. No credit card required.
+          </p>
+        </div>
+        <div class="hero-visual"></div>
+      </div>
+    </section>
+
+    <!-- Service Pillars - LIGHT -->
+    <section id="solutions" class="section-light">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-key="solutions_title">
+            The one platform behind your digital presence
+          </h2>
+          <p data-key="solutions_subtitle">
+            Sell online and in person. Market smarter. Manage everything in one
+            dashboard.
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <div class="pill-card card">
+            <div class="pill-icon">🛍️</div>
+            <h3 data-key="solution_1_title">Sell everywhere</h3>
+            <p data-key="solution_1_desc">
+              Online store, social channels, and in-person selling—unified.
+            </p>
+          </div>
+          <div class="pill-card card">
+            <div class="pill-icon">📈</div>
+            <h3 data-key="solution_2_title">Market & grow</h3>
+            <p data-key="solution_2_desc">
+              Campaigns, messaging, and automations that bring customers back.
+            </p>
+          </div>
+          <div class="pill-card card">
+            <div class="pill-icon">⚙️</div>
+            <h3 data-key="solution_3_title">Manage with confidence</h3>
+            <p data-key="solution_3_desc">
+              Orders, inventory, insights, and team operations—simplified.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid (Bento Style) - DARK -->
+    <section id="features" class="section-dark">
+      <div class="container">
+        <div class="section-head section-head--dark">
+          <h2 data-key="features_title">Everything you need to grow</h2>
+          <p data-key="features_subtitle">
+            A full toolkit to boost your online presence and increase sales.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-item large span-2">
+            <h3 data-key="feat_1_title">Storefront that converts</h3>
+            <p data-key="feat_1_desc">
+              Fast, mobile-first pages designed to turn visitors into customers.
+            </p>
+            <div class="visual-box blue-gradient"></div>
+          </div>
+          <div class="bento-item">
+            <h3 data-key="feat_2_title">Analytics</h3>
+            <p data-key="feat_2_desc">Know what works and double down.</p>
+            <div class="visual-box yellow-gradient"></div>
+          </div>
+          <div class="bento-item">
+            <h3 data-key="feat_3_title">Omnichannel</h3>
+            <p data-key="feat_3_desc">
+              Sell on web, social, and in-store with shared inventory.
+            </p>
+            <div class="visual-box green-gradient"></div>
+          </div>
+          <div class="bento-item span-2">
+            <h3 data-key="feat_4_title">Marketing automation</h3>
+            <p data-key="feat_4_desc">
+              Automate messages and campaigns to increase repeat purchases.
+            </p>
+            <div class="visual-box dark-gradient"></div>
+          </div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric-card">
+            <div class="metric-value" data-key="metric_1_value">1,000,000+</div>
+            <div class="metric-label" data-key="metric_1_label">
+              orders processed
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" data-key="metric_2_value">15%</div>
+            <div class="metric-label" data-key="metric_2_label">
+              higher conversion rate
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" data-key="metric_3_value">24/7</div>
+            <div class="metric-label" data-key="metric_3_label">
+              merchant support
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value" data-key="metric_4_value">13,000+</div>
+            <div class="metric-label" data-key="metric_4_label">
+              integrations ready
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stories" class="section-light">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-key="stories_title">Trusted by merchants at every stage</h2>
+          <p data-key="stories_subtitle">
+            From first sale to global growth—build credibility with a stronger
+            digital presence.
+          </p>
+        </div>
+
+        <div class="stories-grid">
+          <div class="story-card card">
+            <div class="story-tag" data-key="story_1_tag">Get started fast</div>
+            <h3 data-key="story_1_title">A solo merchant, a big idea</h3>
+            <p data-key="story_1_desc">
+              Launch in days with ready templates and simple setup.
+            </p>
+          </div>
+          <div class="story-card card">
+            <div class="story-tag" data-key="story_2_tag">
+              Grow as big as you want
+            </div>
+            <h3 data-key="story_2_title">A growing brand</h3>
+            <p data-key="story_2_desc">
+              Scale marketing and operations without losing control.
+            </p>
+          </div>
+          <div class="story-card card">
+            <div class="story-tag" data-key="story_3_tag">Enterprise-ready</div>
+            <h3 data-key="story_3_title">A mature business</h3>
+            <p data-key="story_3_desc">
+              Custom workflows, roles, and integrations for teams.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scrolling Text (Social Proof vibe) -->
+    <section class="ticker-wrap">
+      <div class="ticker">
+        <div class="ticker__item" data-key="ticker_1">E-Commerce •</div>
+        <div class="ticker__item" data-key="ticker_2">Marketing •</div>
+        <div class="ticker__item" data-key="ticker_3">Analytics •</div>
+        <div class="ticker__item" data-key="ticker_4">Omnichannel •</div>
+        <div class="ticker__item" data-key="ticker_5">Automation •</div>
+        <div class="ticker__item" data-key="ticker_6">Scale •</div>
+        <!-- Duplicate for infinite scroll -->
+        <div class="ticker__item" data-key="ticker_1">E-Commerce •</div>
+        <div class="ticker__item" data-key="ticker_2">Marketing •</div>
+        <div class="ticker__item" data-key="ticker_3">Analytics •</div>
+        <div class="ticker__item" data-key="ticker_4">Omnichannel •</div>
+        <div class="ticker__item" data-key="ticker_5">Automation •</div>
+        <div class="ticker__item" data-key="ticker_6">Scale •</div>
+      </div>
+    </section>
+
+    <section class="section-light" id="start">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-key="steps_title">Start selling in no time</h2>
+          <p data-key="steps_subtitle">
+            A simple setup designed to remove friction and get you live fast.
+          </p>
+        </div>
+
+        <div class="steps">
+          <div class="step card">
+            <div class="step-num">1</div>
+            <h3 data-key="step_1_title">Add your first product</h3>
+            <p data-key="step_1_desc">
+              Create listings in minutes and organize inventory.
+            </p>
+          </div>
+          <div class="step card">
+            <div class="step-num">2</div>
+            <h3 data-key="step_2_title">Customize your store</h3>
+            <p data-key="step_2_desc">
+              Make your brand look premium across devices.
+            </p>
+          </div>
+          <div class="step card">
+            <div class="step-num">3</div>
+            <h3 data-key="step_3_title">Set up payments</h3>
+            <p data-key="step_3_desc">
+              Start accepting payments and track every order.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container text-center">
+        <h2 data-key="cta_limitless" style="color: #fff; margin-bottom: 2rem">
+          Start your free trial today.
+        </h2>
+        <a
+          href="#"
+          class="btn btn-primary"
+          style="background: #fff; color: #000"
+          data-key="btn_start_now"
+          >Start free trial</a
+        >
+      </div>
+    </section>
+
+    <footer class="mega-footer">
+      <div class="container mega-footer__top">
+        <div class="mega-footer__brand">
+          <div class="mega-footer__logo" data-key="brand_footer">anaonline</div>
+          <div class="mega-footer__copy" data-key="footer_copy">
+            © 2025 anaonline
+          </div>
+        </div>
+
+        <div class="mega-footer__grid">
+          <div class="mega-footer__col">
+            <div class="mega-footer__title">Product</div>
+            <a href="#" class="mega-footer__link">Online store</a>
+            <a href="#" class="mega-footer__link">Checkout</a>
+            <a href="#" class="mega-footer__link">Payments</a>
+            <a href="#" class="mega-footer__link">Marketing automation</a>
+            <a href="#" class="mega-footer__link">Analytics</a>
+          </div>
+          <div class="mega-footer__col">
+            <div class="mega-footer__title">Solutions</div>
+            <a href="#" class="mega-footer__link">Sell everywhere</a>
+            <a href="#" class="mega-footer__link">Omnichannel</a>
+            <a href="#" class="mega-footer__link">Local & global</a>
+            <a href="#" class="mega-footer__link">B2B</a>
+            <a href="#" class="mega-footer__link">In‑person POS</a>
+          </div>
+          <div class="mega-footer__col">
+            <div class="mega-footer__title">Resources</div>
+            <a href="#" class="mega-footer__link">Help center</a>
+            <a href="#" class="mega-footer__link">Guides</a>
+            <a href="#" class="mega-footer__link">Blog</a>
+            <a href="#" class="mega-footer__link">Changelog</a>
+            <a href="#" class="mega-footer__link">Community</a>
+          </div>
+          <div class="mega-footer__col">
+            <div class="mega-footer__title">Company</div>
+            <a href="#" class="mega-footer__link">About</a>
+            <a href="#" class="mega-footer__link">Careers</a>
+            <a href="#" class="mega-footer__link">Contact</a>
+            <a href="#" class="mega-footer__link">Privacy</a>
+            <a href="#" class="mega-footer__link">Terms</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mega-footer__bottom">
+        <div class="container mega-footer__bottomInner">
+          <div class="mega-footer__bottomLeft">
+            Built for merchants who want to grow their digital presence.
+          </div>
+          <div class="mega-footer__bottomRight">
+            <a href="#" class="mega-footer__pill">Facebook</a>
+            <a href="#" class="mega-footer__pill">Instagram</a>
+            <a href="#" class="mega-footer__pill">X</a>
+            <a href="#" class="mega-footer__pill">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
